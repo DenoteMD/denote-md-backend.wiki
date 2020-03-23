@@ -21,10 +21,9 @@ Anyone who is in need of storing and sharing Markdown, mostly among engineer and
 
 ## Mockups
 
-![Place holder](https://imgur.com/9OvaetS)
-[Imgur](https://i.imgur.com/9OvaetS.jpg)
+![With placeholder](https://i.imgur.com/9OvaetS.jpg)
 
-![With text](https://imgur.com/TpehnAm)
+![With text](https://imgur.com/TpehnAm.jpg)
 
 
 ## Referral projects

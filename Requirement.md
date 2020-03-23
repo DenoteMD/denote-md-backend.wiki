@@ -1,0 +1,34 @@
+# DenoteMD Product Brief
+
+## Goal
+To have a place for people to store and share Markdown or Latex snippets.
+
+## Target User
+Anyone who is in need of storing and sharing Markdown, mostly among engineer and scientist community.
+
+## User Stories
+
+**1. As a non registered user**
+**I want to create a text snippet**
+**So I can view or share it later**
+
+**Scenario 1:** Quick create a text snippet	
+* Given I am a non-verify user
+* When open denoteMD.com
+* The system will show me a textbox so I can type in
+* I type in my piece of text
+* When I click on Save, the system will save the text and generate a specific link to the piece of text I save. The link should be of the form denotemd.com/RANDOMSTRING
+
+## Mockups
+
+![Place holder](https://imgur.com/9OvaetS)
+
+![With text](https://imgur.com/TpehnAm)
+
+
+Referral projects
+Pastebin.com - #1 paste tool since 2002!
+markdown-it demo
+
+
+

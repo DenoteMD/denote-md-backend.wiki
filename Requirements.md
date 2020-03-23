@@ -1,5 +1,3 @@
-# DenoteMD Product Brief
-
 ## Goal
 To have a place for people to store and share Markdown or Latex snippets.
 

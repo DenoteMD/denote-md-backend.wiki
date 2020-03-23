@@ -8,9 +8,7 @@ Anyone who is in need of storing and sharing Markdown, mostly among engineer and
 
 ## User Stories
 
-**1. As a non registered user**
-**I want to create a text snippet**
-**So I can view or share it later**
+1. **As** a non registered user **I want** to create a text snippet **so that** I can view or share it later
 
 **Scenario 1:** Quick create a text snippet	
 * Given I am a non-verify user

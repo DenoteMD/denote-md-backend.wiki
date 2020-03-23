@@ -22,11 +22,12 @@ Anyone who is in need of storing and sharing Markdown, mostly among engineer and
 ## Mockups
 
 ![Place holder](https://imgur.com/9OvaetS)
+[Imgur](https://i.imgur.com/9OvaetS.jpg)
 
 ![With text](https://imgur.com/TpehnAm)
 
 
-Referral projects
+## Referral projects
 Pastebin.com - #1 paste tool since 2002!
 markdown-it demo
 

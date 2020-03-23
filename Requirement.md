@@ -15,9 +15,9 @@ Anyone who is in need of storing and sharing Markdown, mostly among engineer and
 **Scenario 1:** Quick create a text snippet	
 * Given I am a non-verify user
 * When open denoteMD.com
-* The system will show me a textbox so I can type in
+* The system will show me a text-box so I can type in
 * I type in my piece of text
-* When I click on Save, the system will save the text and generate a specific link to the piece of text I save. The link should be of the form denotemd.com/RANDOMSTRING
+* When I click on Save, the system will save the text and generate a specific link to the piece of text I save. The link should be of the form `denotemd.com/RANDOMSTRING`
 
 ## Mockups
 
@@ -29,8 +29,8 @@ With text
 
 
 ## Referral projects
-Pastebin.com - #1 paste tool since 2002!
-markdown-it demo
+* [Pastebin.com - #1 paste tool since 2002!](https://pastebin.com/)
+* [markdown-it demo](https://markdown-it.github.io/)
 
 
 

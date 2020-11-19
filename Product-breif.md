@@ -49,7 +49,7 @@ The number of daily users? (let’s say 1K)
 | ![Home](https://imgur.com/4vwSLib.jpg) | ![Account](https://imgur.com/bsWcV73.jpg) | ![Editing](https://imgur.com/KK8jjNH.jpg) |
 
 
-[Desktop prototype](https://www.figma.com/proto/3gS0qDa4a9cKAcZAvwAvfq/Denote.md?node-id=2%3A2&viewport=-189%2C222%2C0.40358680486679077&scaling=min-zoom)
+[Desktop interactive prototype](https://www.figma.com/proto/3gS0qDa4a9cKAcZAvwAvfq/Denote.md?node-id=2%3A2&viewport=-189%2C222%2C0.40358680486679077&scaling=min-zoom)
 
 ## User Stories
 

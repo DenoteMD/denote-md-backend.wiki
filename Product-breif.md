@@ -1,6 +1,6 @@
 ## Intro & Goal
 
-The goal is to make DenoteMD become an **online markdownd clipboard** and lightweight editor for people to edit, store and share snippets of text, code, Markdown and Latex.
+The goal is to make DenoteMD become an **online markdown clipboard** and lightweight editor for people to edit, store and share snippets of text, code, Markdown and Latex.
 
 E.g.:
 - Markdown for text makeup

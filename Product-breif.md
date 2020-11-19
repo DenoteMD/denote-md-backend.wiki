@@ -66,18 +66,19 @@ The number of daily users? (let’s say 1K)
 **Scenario 1: A first-time user came to demote.md**
 - Given I am user first time come to denote.md and I want to create a new note to write or copy over text.
 - I will click on `New note` on the top right of the home page.
-- The system will take me to the account page where I find a field to input my email and click continue.
+- The system will take me to the account page where I find a field to input my email and click `Continue`.
 - The system will notify me that my account has been created and send me to the editor page so I can start writing.
 
 **Scenario 2: A returning user retrieved her account**
 - Given I am a returning user on the current device and I am at the home page.
+- I will click on `New note` on the top right of the home page.
 - The system will recognise that I am a returning user on this device.
 - The system will take me to the editor page so I can start writing.
 
 **Scenario 3: A returning user retrieved her account**
 - Given I am a returning user came to denote.md on a new device
 - I will click on `New note` on the top right of the home page.
-- The system will take me to the account page where I find a field to input my email and click continue.
+- The system will take me to the account page where I find a field to input my email and click `Continue`.
 - The system will notify me that it sent an email with the access link to my account.
 - I open the email and click on the link.
 - The system will retrieve my account and take me to the editor page so I can start writing.
@@ -94,7 +95,7 @@ The number of daily users? (let’s say 1K)
 - As a user (after creating new account or retrieving one)
 - The system will show me a page with two textboxes (title and content), so I can type my note in
 - I type in my note in.
-- The system enables Save button.
-- Then I click on Save.
-- The system will save the text and generate a specific link of the form _denotemd.com/title-RANDOMSTRING_ so I can share that with other people.
+- The system enables `Save` button.
+- Then I click on `Save`.
+- The system will save the text and generate a specific link of the form `denotemd.com/title-RANDOMSTRING` so I can share that with other people.
 - The system will disable button save until I type in a new string.

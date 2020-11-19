@@ -7,6 +7,8 @@ E.g.:
 - Code highlight
 - Latex math formula
 
+![Example](https://imgur.com/Vwcn0RC.jpg)
+
 ## Who is it serve?
 Engineers who need to store and share pieces of code or Markdown.
 Scientists who need to store and share pieces of Latex.

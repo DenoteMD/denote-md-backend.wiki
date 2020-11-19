@@ -44,8 +44,8 @@ The number of daily users? (let’s say 1K)
 
 ## Mockups and Prototype
 
-![Home](https://imgur.com/KK8jjNH)
-![Editing](https://imgur.com/KK8jjNH)
+![Home](https://imgur.com/4vwSLib.jpg)
+![Editing](https://imgur.com/KK8jjNH.jpg)
 
 [Desktop prototype](https://www.figma.com/proto/3gS0qDa4a9cKAcZAvwAvfq/Denote.md?node-id=2%3A2&viewport=-189%2C222%2C0.40358680486679077&scaling=min-zoom)
 

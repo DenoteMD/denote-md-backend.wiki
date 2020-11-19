@@ -42,6 +42,9 @@ The number of daily users? (let’s say 1K)
 
 # Specification
 
+## Mockups and Prototype
+[Desktop prototype](https://www.figma.com/proto/3gS0qDa4a9cKAcZAvwAvfq/Denote.md?node-id=2%3A2&viewport=-189%2C222%2C0.40358680486679077&scaling=min-zoom)
+
 ## User Stories
 
 **Epic: Account creating and retrieval**
@@ -87,6 +90,3 @@ The number of daily users? (let’s say 1K)
 - Then I click on Save.
 - The system will save the text and generate a specific link of the form _denotemd.com/title-RANDOMSTRING_ so I can share that with other people.
 - The system will disable button save until I type in a new string.
-
-## Mockups and Prototype
-[Desktop prototype](https://www.figma.com/proto/3gS0qDa4a9cKAcZAvwAvfq/Denote.md?node-id=2%3A2&viewport=-189%2C222%2C0.40358680486679077&scaling=min-zoom)

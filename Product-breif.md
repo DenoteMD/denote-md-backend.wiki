@@ -10,16 +10,16 @@ E.g.:
 ![Example](https://imgur.com/Vwcn0RC.jpg)
 
 ## Who is it serve?
-Engineers who need to store and share pieces of code or Markdown.
-Scientists who need to store and share pieces of Latex.
-Regular people who need to store and share text information.
-Students who need to share a part of teamwork's project
+* Engineers who need to store and share pieces of code or Markdown.
+* Scientists who need to store and share pieces of Latex.
+* Regular people who need to store and share text information.
+* Students who need to share a part of teamwork's project
 
 ## Why build it?
-Something useful that people may need and enjoy using.
-Small size open-source product to build.
-Somebody can reuse code components.
-No extra tool to edit, allowed you to share your idea on the go.
+* Something useful that people may need and enjoy using.
+* Small size open-source product to build.
+* Somebody can reuse code components.
+* No extra tool to edit, allowed you to share your idea on the go.
 
 ## User Research (to be updated)
 ### Dũng

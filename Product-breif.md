@@ -52,6 +52,7 @@ The number of daily users? (let’s say 1K)
 
 
 [Desktop interactive prototype](https://www.figma.com/proto/3gS0qDa4a9cKAcZAvwAvfq/Denote.md?node-id=2%3A2&viewport=-189%2C222%2C0.40358680486679077&scaling=min-zoom)
+
 [Mobile interactive prototype](https://www.figma.com/proto/3gS0qDa4a9cKAcZAvwAvfq/Denote.md?node-id=24%3A65&viewport=-322%2C567%2C0.5265403985977173&scaling=scale-down)
 
 

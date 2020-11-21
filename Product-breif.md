@@ -27,6 +27,7 @@ E.g.:
 - 32-year-old
 - Pain points:
   - Need a place to write down the ideas in Latex (math expression include) while on the move
+  - Insert image to markdown
   - Share it with friends or colleague after writing
   - Share a document that mixing code and formula
   - Share code as an image or embed code

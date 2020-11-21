@@ -9,7 +9,8 @@
    - `feature/feature_name_or_issue_name_here`
    - `bug/bug_name_or_issue_name`
    - `document/update_of_document_here`
-5. Please add our GitHub as your `upstream`
+   - `devops/issue_name_or_summary_of_your_work`
+5. Please fork this repo and add our GitHub as your `upstream`, don't push direct your code to our repo.
 
 ## IDE and extensions
 

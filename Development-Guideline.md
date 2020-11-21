@@ -1,5 +1,10 @@
 # Tool and Rules for Developers
 
+## Contribution Guide
+
+1. Each feature is one pull request
+2. Pull request need contain/link issue number buy using [this](https://docs.github.com/en/free-pro-team@latest/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword)
+
 ## IDE and extensions
 
 Please install following tools and extensions to make sure we have the same configuration

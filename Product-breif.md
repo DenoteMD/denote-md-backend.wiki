@@ -88,7 +88,7 @@ The number of daily users? (let’s say 1K)
 
 
 
-**Epic: Account creating and retrieval**
+**Epic: Create a new note**
 
 | User story title | User story description | Priority | Notes |
 | --- | --- | :---: | --- |

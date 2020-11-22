@@ -1,1 +1,1 @@
-Denote MD - Wiki Licensed under **CC0 1.0 Universal**
+Denote MD - Wiki Licensed Under **CC0 1.0 Universal**

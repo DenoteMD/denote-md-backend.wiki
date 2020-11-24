@@ -71,22 +71,23 @@ The number of daily users? (let’s say 1K)
 - Given I am user first time come to denote.md and I want to create a new note to write or copy over text.
 - I will click on `New note` on the top right of the home page.
 - The system will take me to the account page where I find a field to input my email and click `Continue`.
-- The system will notify me that my account has been created and send me to the editor page so I can start writing.
+- The system will send an email with the access link to my account and redirect me to a page showing a message notifying me that.
+- I open the email and click on the link.
+- Clicking on the link will send me to the editor page so I can start writing.
 
 **Scenario 2: A returning user retrieved her account**
+- Given I am a returning user came to denote.md on a new device
+- I will click on `New note` on the top right of the home page.
+- The system will take me to the account page where I find a field to input my email and click `Continue`.
+- The system will send an email with the access link to my account and redirect me to a page showing a message notifying me that.
+- I open the email and click on the link.
+- Clicking on the link will send me to the editor page so I can start writing.
+
+**Scenario 3: A returning user retrieved her account**
 - Given I am a returning user on the current device and I am at the home page.
 - I will click on `New note` on the top right of the home page.
 - The system will recognise that I am a returning user on this device.
 - The system will take me to the editor page so I can start writing.
-
-**Scenario 3: A returning user retrieved her account**
-- Given I am a returning user came to denote.md on a new device
-- I will click on `New note` on the top right of the home page.
-- The system will take me to the account page where I find a field to input my email and click `Continue`.
-- The system will notify me that it sent an email with the access link to my account.
-- I open the email and click on the link.
-- The system will retrieve my account and take me to the editor page so I can start writing.
-
 
 
 **Epic: Create a new note**

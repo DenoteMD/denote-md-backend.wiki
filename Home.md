@@ -2,7 +2,7 @@
 
 * Product & Business
 
-  * [Product brief](https://github.com/DenoteMD/denote-md/wiki/Product-breif)
+  * [Product brief](https://github.com/DenoteMD/denote-md-backend/wiki/Product-brief)
 
 * Technical & Development
   

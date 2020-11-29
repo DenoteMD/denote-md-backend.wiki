@@ -19,3 +19,4 @@ Please install following tools and extensions to make sure we have the same conf
 - *Editor:* I prefer [Visual Code](https://code.visualstudio.com/)
 - *Code Formatter*: We're only use [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode#review-details)
 - *Code Lint*: We're only use [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+- *MongoDB*: To help you explore MongoDB [MongoDB](https://marketplace.visualstudio.com/items?itemName=mongodb.mongodb-vscode)

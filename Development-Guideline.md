@@ -20,3 +20,4 @@ Please install following tools and extensions to make sure we have the same conf
 - *Code Formatter*: We're only use [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode#review-details)
 - *Code Lint*: We're only use [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 - *MongoDB*: To help you explore MongoDB [MongoDB](https://marketplace.visualstudio.com/items?itemName=mongodb.mongodb-vscode)
+- *Spell check*: To make sure there are no typo [Code Spell Check](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)

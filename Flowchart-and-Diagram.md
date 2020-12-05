@@ -1,6 +1,9 @@
 ##### Table of Contents  
-[Architecture MVP](#architecture)  
-[Authorization](#authorization)  
+* [Architecture MVP](#architecture)  
+* [Authorization](#authorization)  
+* [Sign in/Sign up flowchart](#signin-flowchart)
+* [Create new note flow](#create-new-note)
+
 
 <a name="architecture"/>
 
@@ -14,9 +17,13 @@
 
 ![Authorization](https://raw.githubusercontent.com/DenoteMD/static-content/main/diagrams/denote-md-authorization.png)
 
+<a name="signin-flowchart"/>
+
 # Sign in/Sign up flowchart
 
 ![Sign in/Sign up](https://raw.githubusercontent.com/DenoteMD/static-content/main/diagrams/denote-md-sign-in-sign-up-flow.png)
+
+<a name="create-new-note"/>
 
 # Create new note flow
 
